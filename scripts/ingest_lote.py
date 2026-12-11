@@ -27,6 +27,31 @@ from src.collection_policy import add_collection_argument
 #: Medido: 8 núcleos lógicos. La mitad deja la máquina usable a costa de ~1,5x de tiempo.
 DEFAULT_THREADS = 4
 
+#: CreateProcess acepta hasta 32.767 caracteres; el margen cubre las comillas que agrega list2cmdline. Con 201 rutas
+#: (33.282 caracteres, lote V2.3 de CAP_BT) falló con WinError 206 y no cargó nada (DevGeo, 2026-12-11).
+COMMAND_LIMIT = 30_000
+
+
+def tandas(paths: list[str], cmd_base: list[str], limite: int = COMMAND_LIMIT) -> list[list[str]]:
+    """Parte paths en tandas, en orden, cuya línea de comando (cmd_base + tanda) cabe en limite.
+    Una ruta que sola no cabe corta con ValueError: partirla no la arregla."""
+    base = len(" ".join(cmd_base))
+    partes: list[list[str]] = []
+    actual: list[str] = []
+    largo = base
+    for path in paths:
+        extra = len(path) + 3  # espacio y las comillas de una ruta con espacios
+        if base + extra > limite:
+            raise ValueError(f"la ruta no cabe sola en una línea de comando de {limite} caracteres: {path[:80]}…")
+        if actual and largo + extra > limite:
+            partes.append(actual)
+            actual, largo = [], base
+        actual.append(path)
+        largo += extra
+    if actual:
+        partes.append(actual)
+    return partes
+
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
@@ -39,11 +64,18 @@ def main(argv: list[str] | None = None) -> int:
     paths = [str(p) for p in read_path_list(args.lista)]
     hilos = str(args.threads)
     env = {**os.environ, "PYTHONIOENCODING": "utf-8", "OMP_NUM_THREADS": hilos, "MKL_NUM_THREADS": hilos}
-    cmd = [sys.executable, "-m", "scripts.ingest_local", *paths, "--collection", args.collection]
+    base = [sys.executable, "-m", "scripts.ingest_local", "--collection", args.collection]
     if args.dry_run:
-        cmd.append("--dry-run")
+        base.append("--dry-run")
     flags = getattr(subprocess, "BELOW_NORMAL_PRIORITY_CLASS", 0)  # 0 fuera de Windows
-    return subprocess.call(cmd, env=env, creationflags=flags)
+    partes = tandas(paths, base)
+    for n, tanda in enumerate(partes, 1):
+        if len(partes) > 1:
+            print(f"tanda {n} de {len(partes)}: {len(tanda)} documento(s)", flush=True)
+        rc = subprocess.call(base[:3] + tanda + base[3:], env=env, creationflags=flags)
+        if rc:  # una tanda que falla corta el lote: la siguiente no oculta el error
+            return rc
+    return 0
 
 
 if __name__ == "__main__":
