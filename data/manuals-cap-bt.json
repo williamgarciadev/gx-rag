@@ -101,6 +101,1106 @@
    "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/RTE - Control listas negras (HRTE218A).pdf",
    "ingest": true,
    "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), piloto V2.0 del 2026-12-11: el código del nombre es una clase del banco y un objeto del grafo de core-rag. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Acreditación Batch de Cheques de Otros Bancos (PCC00602).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Administración Pendientes por Cierre de Cuenta (HCC00M05).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Ajuste de cotización para Ctas Vistas (Pcc00133).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Ajuste de Saldos Sobregirados (PCC00028).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Ajuste de Saldos Sobregirados (PCC00128).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Argentina/Carga Histórico Ley 25413 (PCCAR100).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Argentina/Emisión de Estados de Cuenta Batch (PCCBR003).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Argentina/Estado de Cuenta ON-Line Argentina (HECWAR01).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Argentina/Graba Histórico de IVA (PCCAR103).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Argentina/Períodos Especiales (HFST911).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Aviso de Pasaje de Cuentas a Inactivas (PCC00214).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Caja de Ahorros Saldo Deudor (PCC00157).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cambio de Estados de Cuentas Vistas (PCC00145).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cambio de Estados de Operaciones (PCC00145).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cambio de Status - Anulación Cierre Cuenta vista (PRTE461).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cambio estado acuerdos (PCC00030).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cierre de CC y CA (PCC00099).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cobertura en Cuentas Vista con Experto (PCC00117).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cobertura y Transferencia de Cuenta Corriente Transaccional (HCC00008).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cobertura y Transferencia de Cuentas Corrientes Batch (PCC00017).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cobrador de Saldos Pendientes (PCC00008).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cobro de Comisiones por administración de acuerdos (PCC00092).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cobro de Comisión Apertura Cuenta Vista (HPRD002).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cobro de comisión por inactividad CC y CA (PCC00094).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cobro de Comisión por No Utilización de acuerdos (PCC00192).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cobro de Impuesto a las Ganancias sobre Intereses Pagados (PCCAR002).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cobro de Intereses por sobregiro - débito en CC (PCC01037).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cobro de Intereses por Sobregiro con Contratos (PCC00037).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cobro de Intereses por Sobregiro con Contratos (PCC00097).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cobro de Intereses por Sobregiro con Contratos y Créditos Internos (PCC00037).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cobro Seguro de Vida por CC Sobregirada (PCC00093).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Colombia/Intereses por Sobregiro (PCCCOL37).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Colombia/Pasaje de Estado de CV con Contabilidad (PCC00314).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Consulta de Ahorro Programado (HPRDP003).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Consulta y Anulación de Libretas (HCV0004).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Control Listas Negras múltiples (PPRD228).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cuenta de Ahorro Junior (PCC00600).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cálculo de Comisiones Genérica (PCC00006).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cálculo de Estadísticas - Generación FSH017 (PCC00001).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Demonio - CTS Distribución (PDEPE400).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Devengado Vista (PCC00003).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Débito en CV de Intereses por sobregiro (PCC01037).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Ecuador/Cobro Impuesto Ganancias Sobre Intereses Pagados a CCCA (PDEEC002).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Envío al Clearing de Cheques Descontados y Depositados al Cobro (PCC00026).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Informe de CC-CA dependiendo del Status (RCC00016).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Informe de CC-CA Inactivas Inventariadas (RCC00015).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Liquidación de CV (HPRD299).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Manejo de Expertos (HCC00108).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Mantenimiento Transferencia de Fondos entre CV (HCV0008A).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Pasaje a Fondo de Seguros - Tesoro Con Contabilidad (PCC00399).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Pasaje a Inactivas de Cuentas Vista con Contabilidad (PCC00114).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Pasaje a Status Diferente por Cheques Rechazados (PCC00060).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Pasaje de Cuentas Vista a Status de Inactivas (PCC00014).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Pasaje de Estado de CV con Contabilidad (PCC00314).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Pasaje de Fecha Vto (PCC00601).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Perú/Canje de Salida, Acreditación de Cheques al Vencimiento (PDEPE027).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Perú/Clearing enviado genero bandeja (PCLE200).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Perú/CTS - Salarios, retiros, embargos (HDEPE005).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Perú/Modificación de motivos de ONP (HCC00611).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/RTE/Afectación Garantia CA (PRTE415).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/RTE/Ajuste FVal - Cierre CC Deudora (HRTE626).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/RTE/Anulación Baja Cheque Certificado (PRTE160A).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/RTE/Anulación de cheques rechazados (PRTE604).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/RTE/Cierre de Cuenta Vista (PRTE0601).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/RTE/Cierre de Cuenta Vista (PRTE0602).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/RTE/Cierre de Cuenta Vista (PRTE061).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/RTE/Control Estado Cuenta Vista para Instrucciones ingresadas (PRTE178).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/RTE/Depósito de cheques multiplaza (PRTE192).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/RTE/Graba caja del usuario que confirma en FSE111 (PRTECAJ5).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/RTE/Graba Titulares en Textos (PRTET300).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/RTE/Grabar Usuario de baja (PRTE261).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/RTE/Incremento o Decremento en acuerdos (HRTE628).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/RTE/Marca Itanu=99 (PRTE600).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/RTE/Pasaje a Inactivas con Contabilidad (PRTE0114).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/RTE/Rechazo de Cheques (PVAC207).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/RTE/Renovación de acuerdos (HRTE627).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/RTE Clase de tasa - Renovación automática de acuerdos (PRTE364).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Uruguay/Proceso de carga para tabla extensión de saldos diarios (PCC00057).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Vencimiento de Acuerdos en Cuenta (PCC00075).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Actualiza FSX230 (PCC00540).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Anulación de Chequeras (HSCH036).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Anulación Valores al Cobro (PCLE812).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Cambia Estado Inhabilitados por BCRA (PCC00121).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Chequeras Especiales (HSCH200).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Cobranza Valores al Cobro (HCLE811).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Controles para cheques con orden de no pagar (PCCAR014).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Depurador de tabla FSE111 (PCCD0027).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Desplazamiento de Cheques (PCC00019).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Generación de información a BCRA (PCHR12A).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Generación Saldos Módulo Cheque Gerencia (PCLE252).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Lista de Inhabilitados (PCHR0031) .pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Manejo de rechazos por ventanilla (HCHR0052).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Mantenimiento de Orden de No Pago (HCC00515).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Marca Estado FSD011 (PCLE0102).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Motivo de rechazo de cheques (HCLE812).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Nuevo estado de cheque (HSCH012).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/ONP Presentación al cobro (HCHR0050).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Pasaje de Cheques a Tesorero (HCLE0100).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Pasaje de ONP a Sin Fondos (PCHR0019).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Perú/Cambios en solicitudes Chequeras (HDEPE016).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Perú/Pago y rechazo OP (HDEPE040).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Planilla de declaración jurada de cheques rechazados (HCHR0062).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Reportes rechazos de Cheque (HCHR0020).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/RTE/Alta cheques en custodia (hVAC180).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/RTE/Copia PfdPer1-2 en ItImp19-20 (HCHR0042).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/RTE/Graba Nº de cheque en siguiente Ordinal (PRTE370).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/RTE/Marca de cantidad de chequeras sin costo (PSCH032).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/RTE/Motivo de rechazo de cheques (HCLE812).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/RTE/Pagos de Cheque 50000 (HCCAR010).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/RTE/Rechazo de Cheques (PVAC218).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/Analiza presencia del banco en plaza de depósito (HCLE160).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/Aulación de Pago de Multa (PCHR0039).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/Clearing enviado generó bandeja (PCLE200).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/Clearing enviado rechazos (PCLE201).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/Clearing recibido - Graba CLE112 (PCLE140).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/Clearing recibido - Marca CLE112 en Anulación (PCLE145).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/Clearing recibido - No rechazado (HCLE210).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/Clearing recibido Batch I (PCLE100).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/Clearing recibido Batch II (PCLE104A).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/Comisión en Cámara Recibida (PCLE150).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/Detalle de Clearing Recibido (HCLE111).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/Grabar Sucursal al Generar Transacción de Error (PNUCL000).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/Pasaje de ONP a Sin Fondos (PCHR0019).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/Rechazo Formal Clearing (PCLE112).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/Rechazos cheques enviada (HCHR0023).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/Reportes de errores de Cheques Rechazados (HCHR0040).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/RTE Comisión de pregiro (PRTE710).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/RTE Copia número de cheque (PCHR0038).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Acreditación Automática de Aforo (PVac203).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Acreditación Automática de Aforo (PVac208).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Acreditación Automática de Cheques al Vencimiento (PCC00027).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Actualización Saldo Acumulado por Empresa Corresponsal (PVAC167).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Apertura de Saldos por Número de Cheque (PVAC205).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Automatización Rechazo de Valores al Cobro (PVac200).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Cámara recibida - Contab Fecha Valor (PVAC238).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Devengado Comisiones a Pagar al Corresponsal en A (PVAC164).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Devengado Comisiones a pagar al Corresponsal en D y F (PVAC165).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Diferimiento de Valores al Cobro (PVac201).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Generación de FSD603 para cheques propios depositados al cobro (PVAC152).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Graba Motivo de Rechazo (PVAC202).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Habilitación de Cheques Propios (HVAC120).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Interfaz Entrada Cheques (PVAC107).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Interfaz Salida Boletas (PVAC105).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Posición Cheques (HVAC113).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Rechazo - Diferimiento de Cheques C2 (HVAC108).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Rechazo de Cheques B - C1 (HVAC112).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Rechazo de la Depositaria (PVAC206).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Reporte Cheques Rechazados Cámara Recibida (HVAC240).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Reportes Varios (HVAC157).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Rte Ingreso de Boleta (HVAC101).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/RTE INGRESO DE BOLETA (HVAC701).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Toma Número de Boleta (PRTE012L).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/Valores al cobro (HCLE800).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/Valores al Cobro (PVAC161).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/Argentina/RTE Impuesto Débitos y Créditos - Graba FSR011 (PRTE235).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/CDA - Acreditación intereses (HPF00269).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/CDA - Detalle de Certificados para el BCP (RDP00019).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/Colombia/Aplicativo depósitos a término (HCDT0001).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/Colombia/Impreso Certificados Depósito (HCDT0033).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/Colombia/Reposición CDT (HCDT0034).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/Colombia/RTEs Custodia de Certificado (HCDT0041).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/Listado de Cambio de Condiciones de Renovación (RFS00186).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/Listado Depósitos en Garantía (RRBR0002).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/OPR-30-01-2.1 - Aplicativo de depósito a termino (HCDT0001).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/Pago Periódico de Intereses (PDP00004).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Actualiza Tasa nuevo acuerdo (PRTE364).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Alta de DPF (PRTE001).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Atributos DPF (PRTE582).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Cancelación Anticipada DPF - Personas Jurídicas (PRTE256).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Cancelación de Depósitos a Plazo (PRTE006).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/CDA - Rutina de Solicitud de beneficiario y grabado de la tabla (HRTE851).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Condicionar Impresos (PRTE800).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Control alta DPF (HRTE625).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Control cancelación DPF (HRTE229).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Control de retiros DPF (HDP00014).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Control de Tasa Máxima - CDA (HRTE263).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Control máximo permitido en alta de DPF (HRTE190).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Copia de datos de DPF (HRTE147).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Endoso y Fraccionamiento (HRTE306b).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Genera rubro de pendiente (PRTE412).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Graba datos en Ordinal para Fraccionamiento (HDP0039).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Historia endoso DPF (PDP0036).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Impreso Liquidación DPF Ajuste CER (PRTE181).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Libre Retiro de Intereses Devengados (HRTE206).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Pago Periódico de Intereses para DPF (PRTE001A).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Pignoración de DPFs (PRTE372).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Pignoración parcial de DPF (HRTE370).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/PLAZO FICTO DEPÓSITOS (PRTE167).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Registro de Agente y Relación Y u O en el alta de DPF (HRTE156).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Relación CDA - Beneficiarios (HRTE853).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/RTE Control Plan de Pagos FSD601 (PRTE805).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/RTE Control Tasa DPF (HRTEP052).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/RTE Facultades alta DPF (HRTE2500).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/RTE para modificación de días de revisión (PRTE620).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/Simulador de DPF (HDPS001).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Interfaz subida-bajada de archivos (HFRSPOOL).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Manejo de Expertos (HCC00108).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Manuales/Vencimiento de Acuerdos en Cuenta (HRTE801).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/Actualiza Fecha Último Movimiento Cheque otro Banco (PRTE621).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/Analiza Sucursal de Asiento y Sucursal de Cuenta (HRTE446).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/Cambio de Estado de Operaciones (PRTE153).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/Cancelación de Depósitos a Plazo (PRTE006).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/Control de Embargos - Canje recibido (PRTE270).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/Copia Importe 5 en Scfunc (PVAC225).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/Copia Nº Operación a Referencia otro Ordinal (HRTE355).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/Copia Nº Operación a Referencia otro Ordinal (PRTE357).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/Copia Plus y Días de Revisión (PRTE424).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/Genera FSR111 (PRTE111R).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/Recupera Fecha Útimo Movimiento Cheque Otro Banco (PRTE622).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/RTE - Control Módulo y Tipo Operación (HRTE755).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/RTE - Copia Importe Operación según Cálculos (PRTE363).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/RTE Acreditación graba nombre banco del cheque (PRTE418).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/RTE Cierre cuenta vista graba motivo en referencia (HRTE417).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/RTE Copia Importe 5 del preformato al Importe 5 del Ordinal Asociado (PRTE0801).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/RTE Copia Importe 8 del preformato al Importe 10 (HRTE820).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/RTE Copia Itref en Itcheq (HRTE362).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/RTE Excepción límite saldo (HRTE717).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/RTE Transferencia graba datos cuenta originante (HRTE419).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/Traslada Nro. de Caja a Itccos y Scfunc (PRTE830).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/Update Itfval por Itfvto (HRTE143).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), lote V2.1 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
   }
  ]
 }
