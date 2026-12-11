@@ -16,7 +16,10 @@ import argparse
 # `gx_doc` mal escrito llegaba al SQL, no matcheaba nada y volvía como "Sin
 # resultados", que el agente lee como evidencia sobre el CORPUS y no sobre su
 # propio argumento.
-KNOWN_COLLECTIONS = ("gx_docs", "bt_docs", "gx_syntax", "bt_apis", "gx_kb_objects")
+# bt_docs_v2: la documentación Bantotal V2.x de docs/CAP_BT (2026-12-11). Va aparte de bt_docs (V3R1) para que
+# el top-k no mezcle versiones, y no se publica: varios manuales traen usuarios y claves de ejemplo.
+V2_COLLECTION = "bt_docs_v2"
+KNOWN_COLLECTIONS = ("gx_docs", "bt_docs", "gx_syntax", "bt_apis", "gx_kb_objects", V2_COLLECTION)
 DEFAULT_COLLECTION = "gx_docs"
 
 # La coleccion de objetos de Knowledge Base exige `kb_name` en los filtros. Es lo que
@@ -44,7 +47,7 @@ WRITABLE_COLLECTIONS = frozenset({"gx_docs", "gx_syntax"})
 # SE DECLARA POR SUSTRACCION, no por enumeración de lo público: el default seguro
 # tiene que ser "no se publica". Con una lista blanca, agregar una colección y
 # olvidarse de la lista la deja pública; con esta forma, la deja privada.
-NON_PUBLIC_COLLECTIONS = frozenset({KB_COLLECTION})
+NON_PUBLIC_COLLECTIONS = frozenset({KB_COLLECTION, V2_COLLECTION})
 PUBLIC_COLLECTIONS = frozenset(KNOWN_COLLECTIONS) - NON_PUBLIC_COLLECTIONS
 
 

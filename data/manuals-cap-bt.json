@@ -1,0 +1,106 @@
+{
+ "root": "F:/ProyectosClaude/docs",
+ "collection": "bt_docs_v2",
+ "documents": [
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Acreditación Automática de Cheques al Vencimiento (PCC00027).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), piloto V2.0 del 2026-12-11: el código del nombre es una clase del banco y un objeto del grafo de core-rag. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Bloqueo de Producto por Suspensión Devengado (PCC00055).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), piloto V2.0 del 2026-12-11: el código del nombre es una clase del banco y un objeto del grafo de core-rag. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Cobro de Comisiones por CC sobregirada (PCC00090).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), piloto V2.0 del 2026-12-11: el código del nombre es una clase del banco y un objeto del grafo de core-rag. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Comisión Exceso Sobregiro (PCC00087).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), piloto V2.0 del 2026-12-11: el código del nombre es una clase del banco y un objeto del grafo de core-rag. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Generación FSH021 por fecha valor contable (PCC00221).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), piloto V2.0 del 2026-12-11: el código del nombre es una clase del banco y un objeto del grafo de core-rag. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Perú/Ajuste CTS (PDEPE110).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), piloto V2.0 del 2026-12-11: el código del nombre es una clase del banco y un objeto del grafo de core-rag. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/RTE/Control de Existencia de Cheques en Operación (HRTE102P).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), piloto V2.0 del 2026-12-11: el código del nombre es una clase del banco y un objeto del grafo de core-rag. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/CCCA/Transferencias entre Cuentas Vistas (PCV0009).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), piloto V2.0 del 2026-12-11: el código del nombre es una clase del banco y un objeto del grafo de core-rag. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Generación Archivo Plano Cheques (HCV0012).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), piloto V2.0 del 2026-12-11: el código del nombre es una clase del banco y un objeto del grafo de core-rag. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Cheques/Pasaje de rubros cheques de gerencia vencidos (PSCH029).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), piloto V2.0 del 2026-12-11: el código del nombre es una clase del banco y un objeto del grafo de core-rag. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/Administración de Cheques Rechazados (HCHR0005).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), piloto V2.0 del 2026-12-11: el código del nombre es una clase del banco y un objeto del grafo de core-rag. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/Generación de información a BCRA (PCHR12A).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), piloto V2.0 del 2026-12-11: el código del nombre es una clase del banco y un objeto del grafo de core-rag. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Apertura de Boletas de Depósito Valores al Cobro (HVAC159).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), piloto V2.0 del 2026-12-11: el código del nombre es una clase del banco y un objeto del grafo de core-rag. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Clearing/VAC/Motivo de Rechazo de Cheques (PChr0001).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), piloto V2.0 del 2026-12-11: el código del nombre es una clase del banco y un objeto del grafo de core-rag. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/Alta DPF con Cheque de Otro Banco (PDP00036).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), piloto V2.0 del 2026-12-11: el código del nombre es una clase del banco y un objeto del grafo de core-rag. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/Renovación Automática de DPF (PDP00001).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), piloto V2.0 del 2026-12-11: el código del nombre es una clase del banco y un objeto del grafo de core-rag. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Control Incremento Capital DPF (HRTE155).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), piloto V2.0 del 2026-12-11: el código del nombre es una clase del banco y un objeto del grafo de core-rag. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Depósitos a Plazo/RTE/Pignoración parcial de DPF (HRTE371).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), piloto V2.0 del 2026-12-11: el código del nombre es una clase del banco y un objeto del grafo de core-rag. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/Preformato de Selección de operaciones por cheques (HPF00111).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), piloto V2.0 del 2026-12-11: el código del nombre es una clase del banco y un objeto del grafo de core-rag. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.PASIVAS/RTE/RTE - Control listas negras (HRTE218A).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.PASIVAS), piloto V2.0 del 2026-12-11: el código del nombre es una clase del banco y un objeto del grafo de core-rag. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  }
+ ]
+}

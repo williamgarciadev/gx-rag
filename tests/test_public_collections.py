@@ -27,6 +27,19 @@ def test_the_kb_collection_is_not_public():
     assert "gx_kb_objects" not in srv.PUBLIC_COLLECTIONS
 
 
+def test_the_bantotal_v2_collection_exists_and_is_not_public():
+    """bt_docs_v2 guarda la documentación Bantotal V2.x de CAP_BT (2026-12-11): va aparte de bt_docs (V3R1) para
+    que el top-k no mezcle versiones, y no se publica porque trae manuales con credenciales de ejemplo."""
+    assert "bt_docs_v2" in srv.KNOWN_COLLECTIONS
+    assert "bt_docs_v2" in srv.NON_PUBLIC_COLLECTIONS
+    assert srv.reject_non_public_collection("bt_docs_v2") is not None
+
+
+def test_bt_docs_stays_public():
+    """Caso negativo: separar la V2 no cambia la colección V3R1 que ya se publica."""
+    assert "bt_docs" in srv.PUBLIC_COLLECTIONS
+
+
 def test_public_collections_is_declared_by_subtraction():
     """El default seguro es "no se publica", y eso exige restar, no enumerar.
 
