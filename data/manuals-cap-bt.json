@@ -1826,6 +1826,1011 @@
    "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.ACTIVAS/RTE/RTE Exoneración IVA (HRTE900A).pdf",
    "ingest": true,
    "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.ACTIVAS), lote V2.2 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Clientes/Mantenimiento de clientes (HBRKJ009).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Clientes/Mantenimiento de tipo de clientes (HBRKJ004).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Comisiones/Facturación Mensual (HBRKJ055).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Consultas y Listados/Información para SuperIntendencia de AFJP (HBRKJ092).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Consultas y Listados/Listado de plazos fijos liquidados (HBRKJ110).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Consultas y Listados/Reporte de Instrucciones Liquidadas (HBRKJ060).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Consultas y Listados/Reporte de Instrucciones Liquidadas - Interno (HBRKJ079).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Consultas y Listados/Reporte de instrucciones pendientes de liquidación (HBRKJ070).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Consultas y Listados/Reporte de instrucciones pendientes de liquidación - Interno (HBRKJ047).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Consultas y Listados/Reporte de Posiciones Valuadas (HBRKJ063).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Consultas y Listados/Reporte de Posiciones Valuadas - Interno (HBRKJ085).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Consultas y Listados/Reporte histórico de custodia de  plazos fijos (HBRKJ113).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Consultas y Listados/Reportes de Custodia de Plazos Fijos a una Fecha (HBRKJ107).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Custodia Plazo Fijo/Confirmación de Baja Custodia de Plazo Fijo (HBRKJ983).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Custodia Plazo Fijo/Confirmación de Modificación de Custodia de Plazo Fijo (HBRKJ986).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Custodia Plazo Fijo/Confirmación de vencimiento Custodia de Plazos Fijos (HBRKJ984).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Custodia Plazo Fijo/Confirmación Ingreso Custodia de Plazo Fijo (HBRKJ985).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Custodia Plazo Fijo/Ingreso Custodia de Plazos Fijos (HBRKJ999).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Custodia Plazo Fijo/Modificación y baja de plazos fijos (HBRKJ990).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Custodia Plazo Fijo/Trabajar con Tipos de Plazo Fijo (HBRKJ996).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Custodia Plazo Fijo/Vencimiento de Custodia de Plazo Fijo (HBRKJ989).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Fiduciary Deposit/Distribución por Arreglo Fiduciario (PBRKQ062).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Fiduciary Deposit/Importación de cuentas y saldos (HBRKQ066).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Fiduciary Deposit/Mantenimiento de Arreglo Fiduciario (HBRKQ027).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Fiduciary Deposit/Posiciones Generales (HBRKQ084).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Fiduciary Deposit/Rutina de selección de Arreglo Fiduciario (PBRKQR01).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Instrucciones/Baja de Instrucciones (HBRKJ037).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Instrucciones/Baja de Instrucciones - Confirmación (HBRKJ039).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Instrucciones/Ingreso de Instrucciones (HBRKJ001).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Instrucciones/Liquidación de Instrucciones (HBRKJ033).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Instrucciones/Liquidación de Instrucciones - Confirmación (HBRKJ035).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Instrucciones/Mantenimiento de Códigos de Validación (HBRKJ020).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Instrucciones/Modificación de Instrucciones (HBRKJ041).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Instrucciones/Modificación de Instrucciones - Confirmación (HBRKJ044).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Instrucciones/Reverso de Instrucciones Liquidadas (HBRKJ050).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Instrucciones/Reverso de Instrucciones Liquidadas - Confirmación (HBRKJ053).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Banca Privada/Instrucciones/Validación de Instrucciones (HBRKJ030).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Conexión - Sistemas Información/Carga Cotizaciones BCU (HBRKX041).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Fondos/Cobro de IRPF en los Fondos (PFDO1830).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Fondos/Comisión a Vendedores (HFDO3310).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Fondos/Envío de Estado de Cuenta (HFDO0475).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Genérico/ABM Corredores (HBRKF210).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Genérico/Agrupador de Países (HBRKIG01).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Genérico/Blotter (HBRKI330).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Genérico/Consultas de Posición (HBRKC352).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Genérico/Control anulación de concertación mayorista (PBRKIRVW).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Genérico/Control de Relación de Rubros (HBRKCT67).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Genérico/Gestión de Cuentas Cliente/Instrucciones Permanentes (HBRKI310).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Genérico/Gestión de Cuentas Cliente/Relaciones de mensajes SWIFT (HBRKC253).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Genérico/Jerarquización de la clasificación subjetiva de Especies (HBRKI490).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Genérico/Mantenimiento de Especies (HBRKDC00).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Genérico/Mercados y Productos/Mantenimiento de Modos de Liquidación (HBRKI240).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Genérico/Reglas Determinación de Cuentas Contables (HBRKI073).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Genérico/RTE/Alerta sobre operaciones ingresadas (PBRKIRBD).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Genérico/RTE/Baja de Saldo en el Ordinal (PBRKIRTW).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Genérico/RTE/RTE Concertación (PBRKIRVX).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Genérico/RTE/RTE Envio de Mensaje SWIFT desde Mercado (PBRKIRVO).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Genérico/RTE/RTE Modifica Subordinal según Preformato (PBRKIRVP).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Genérico/RTE/RTE Selección de Cuenta Contable (PBRKIRVM).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Cambios/Control de Límites - Cambios Mayorista (HBRKL400).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Cambios/Forward y Futuro/Concertación de Futuros (HBRKC116).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Cambios/Forward y Futuro/Mantenimiento de Códigos de Vencimiento (HBRKI500).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Cambios/Ingreso de tasas Forward (HBRKC200).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Cambios/Límites pendientes a otorgar por Cuenta (HBRKL450).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Cambios/Preliquidacion de Cambios (HBRKC245).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Cambios/Profits And Losses/Administración de Límites Operaciones de Banca (HBRKC287).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Cambios/Profits And Losses/Contabilización de Profits And Losses por Banca (PBRKC407).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Cambios/Profits And Losses/Depuración de la tabla FSFCI21 (PBRKCI41).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Cambios/Profits And Losses/Determinación de Banca (RBRKC274).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Cambios/Profits And Losses/Generación Batch de Operaciones de Cambios (PBRKC405).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Cambios/Profits And Losses/Mantenimiento de Bancas (HBRKC264).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Cambios/Profits And Losses/Mantenimiento de Tolerancias por Banca (HBRKC275).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Cambios/Profits And Losses/Mantenimiento de Utilidades por Banca (HBRKC291).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Cambios/Profits And Losses/Modificación de Cotización Base (HBRKC282).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Cambios/Profits And Losses/Proceso de Operaciones de Cierre en FSFC21 (PBRKC405).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Cambios/Profits And Losses/Reporte de Resultado de Cambios (HBRKC295).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Cambios/Profits And Losses/RTE Marca en FSFC21 (PBRKRTAC).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Cambios/Profits And Losses/Tolerancia de Monedas por Banca (RBRKC281).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Cambios/Rte de operaciones a término (PBRKFRTL).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Dinero/Grabar textos en dinero (PBRKIRVF).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Dinero/Listado de control de cesiones (HBRKI471).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Dinero/Mandato - Cesión de clientes (HBRKD030).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Dinero/Preseteo de Dinero (HBRKD020).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Dinero/Reportes de Cesión de Depósitos (HBRK2220).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Dinero/Repos con BCU (HBRKD207).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Dinero/Rte Controla que Exista un texto (PBRKIRVJ).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Dinero/Rte graba textos Dinero para Constancia de Depósito (PBRKIRWO).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Dinero/Rte graba textos Dinero para Instrucciones del Comitente (PBRKIRWP).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Dinero/RTE para forzar plazo tipo de día y año en Fsd016 (PBRKIRWF).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Concertación de Cauciones-REPO (HBRKI111).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Concertación de Órdenes de Cauciones (HBRKI119).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Controles Operativos en Ingreso de Orden (HBRKI420).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Custodia de Títulos Valores/Conciliación Automática (HBRK1167).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Custodia de Títulos Valores/Historial de Movimientos Comitentes (HBRK1300).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Custodia de Títulos Valores/Liquidación de depósitos (HBRKI572).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Custodia de Títulos Valores/Manejo de Custodia (HBRKI161).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Definición y Administración de Títulos Valores/Anulación de Pre-Concertación y Liberación de reserva de fondos en liquidación (HBRKI640).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Definición y Administración de Títulos Valores/Carga automática de cotizaciones de Reuters (HBRK0353).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Definición y Administración de Títulos Valores/Carga de Cotizaciones desde Bolsa (HBRKI900).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Definición y Administración de Títulos Valores/Emisores Institucionales (HBRKIG06).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Definición y Administración de Títulos Valores/Generación de cupones (HBRK0292).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Definición y Administración de Títulos Valores/Generación de Cupones por Fecha (HBRKI936).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Definición y Administración de Títulos Valores/Instrumentos en Índices Bursátiles (HBRKIA01).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Definición y Administración de Títulos Valores/Mantenimiento de Emisores (HBRKI557).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Definición y Administración de Títulos Valores/Mantenimiento de Especies (HBRK0226).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Definición y Administración de Títulos Valores/Mantenimiento de Especies (HBRKDC00).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Definición y Administración de Títulos Valores/Mantenimiento de Papeles (HBRK0226).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Definición y Administración de Títulos Valores/Modificaciones del Mantenimiento de Papeles - Circular 2015 (HBRK0227).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Definición y Administración de Títulos Valores/Pizarra de Cotizaciones (HBRKI320).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Definición y Administración de Títulos Valores/Reducción de Valor Nominal (HBRK1205).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Gestión de Cuentas Cliente/Alta de Cuentas Específicas para Títulos (HBRKI600).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Gestión de Cuentas Cliente/Controles de Documentos (HBRKI410).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Gestión de Cuentas Cliente/Supervisión de Instrucciones por Cuenta (HBRK1213).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Listado de Cartera Propia y Cuentas Relacionadas (HBRKI870).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Listados y Reportes/Cash Flow (HBRKI231).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Listados y Reportes/Consulta de Especies (HBRKI385).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Listados y Reportes/Consulta de Papeles sin Precio (HBRKI648).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Listados y Reportes/Control Contabilidad-Custodia de saldos en linea (HBRKCT75).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Listados y Reportes/Control de Límites por Mandato (HBRKI455).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Listados y Reportes/Corrección FSFT50 de bloqueos (HBRKCT81).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Listados y Reportes/Listado Cierre Diario de Posiciones (HBRKI505).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Listados y Reportes/Listado de cartera propia, directores y gerentes (HBRKI870).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Listados y Reportes/Listado de saldos de custodia por cuenta (HBRKI932).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Listados y Reportes/Listado recordatorio de servicio financiero (HBRKI386).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Listados y Reportes/Listado recordatorio de Servicios Financieros (HBRKI388).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Listados y Reportes/Maestro de Comitentes (HBRKI235).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Listados y Reportes/Medición de Trading (HBRK0998).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Listados y Reportes/Productos Custodiados por BCU - Residencia (HBRKI654).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Listados y Reportes/Transferencias Electrónicas (HBRKI380).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/Administración de Garantía Caución-REPO (HBRKI115).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/Agrupador de Operaciones a Liquidar (HBRKI068).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/Anulación de Comisiones en FSR016 (PBRKIRBC).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/Concertación de Cauciones-REPO (HBRKI111).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/Consulta del Papel en órdenes y concertación (HBRKI379).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/Liquidación Compensada (HBRKI142).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/Mantenimiento de Entes de Liquidación (HBRKS216).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/Mantenimientos de Forma de Liquidación (HBRKS213).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/Modificación de Operaciones (HBRKI145).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/Operativa de Compra Inmediata (HBRKI958).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/RTEs/Rte - Graba fecha de vto de la especie (PBRKIRW2).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/RTEs/RTE Alta de garantía en las custodias (PBRKIRTH).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/RTEs/RTE Aumento de Garantía (PBRKIRTI).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/RTEs/RTE Comisión Causión (PBRKI786).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/RTEs/RTE Confirmación de Comisiones (PBRKIRVK).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/RTEs/RTE controla concertación no permita anular orden cargada RM (PBRKIRVX).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/RTEs/RTE Datos CC (PBRKRTE8).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/RTEs/RTE de bloqueo de saldos de custodia (HBRKIRVR).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/RTEs/Rte de confirmación graba operación como texto (PBRKFRTK).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/RTEs/RTE de Liquidación Compensada (PBRKIRUQ).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/RTEs/RTE Desglose de Ordinal Repetitivo (PBRKRTEZ).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/RTEs/RTE Disminución de Garantía (PBRKIRTJ).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/RTEs/Rte graba diferencia de importes entre ordinales (PBRKIRVL).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/RTEs/RTE Ingreso de Custodia en Cuenta Puente (PBRKIRTK).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/RTEs/Rte que convierte el precio a la moneda de la especie (PBRKIRUS).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/RTEs/RTE que graba la descripción de la especie como referencia (PBRKIRR1).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/RTEs/Rte que graba los textos RUT y consumidor final (PBRKIRW4).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/RTEs/Rte que graba textos en pago de renta (PBRKIRW3).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/RTEs/RTE Referencia con código de especie de custodia (PBRKIRV2).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Mercados y Productos/RTEs/RTE Salida de Custodia en Cuenta Puente (PBRKIRUK).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Procesos de Cadena/Ajuste de aforo (PBRKCI29).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Procesos de Cadena/Ajuste de Movimientos por Fecha Valor Contable (PBRKCI44).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Procesos de Cadena/Ajuste de resultados por venta de Títulos (PBRKI863).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Procesos de Cadena/Ajuste de Valores Vencidos de Títulos (PBRKCI31).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Procesos de Cadena/Ajuste Diario de Especies (PBRKCI21).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Procesos de Cadena/Baja de órdenes batch (PBRKCI22).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Procesos de Cadena/Cierre - Copia de saldos anuales de custodia (PBRKCI23).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Procesos de Cadena/Cierre - Elimina registros de tablas auxiliares de mercado de capitales (PBRKCI24).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Procesos de Cadena/Comisiones de Operaciones de Terceros MAE 1 (HBRKI121).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Procesos de Cadena/Comisión de tenencia por promedio mensual de títulos 2 (PBRKCI26).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Procesos de Cadena/Comisión por Mantenimiento de Cuenta (PBRKCI30).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Procesos de Cadena/Comisión por Tenencia según Promedio (PBRKCI26).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Procesos de Cadena/Copia de saldos anuales de títulos (PBRKCI23).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Procesos de Cadena/Corte de Cupón Automático (PBRKCI45).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Procesos de Cadena/Proceso de Cierre pasa de UI a Pesos (PBRKCH51).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Procesos de Cadena/Reconocimiento de Ganancias (PBRK0396).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Procesos de Cadena/Resultados de valuación bonos y letras (PBRKCI38).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Procesos de Cadena/Resultados de índice Bonos y Letras (PBRKCI39).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Procesos de Cadena/Resultados operativos y cupón de bonos (PBRKCI40).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Procesos de Cadena/Valuación de Letras de Tesorería (PBRKCI35).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Reducción de Valor Nominal (HBRK1205).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Rutinas Genéricas y Simuladores/Afectación por Cartera Propia (PBRKIRW5).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Rutinas Genéricas y Simuladores/Datos Inventarios Valores (PBRKI520).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Rutinas Genéricas y Simuladores/Información para el Inventariado de Valores (HBRKI499).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Rutinas Genéricas y Simuladores/Información para el Inventariado de Valores (PBRKI520).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Rutinas Genéricas y Simuladores/Rte control de stock Propio (PBRKIRWW).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Rutinas Genéricas y Simuladores/Rte Forma de Pago en Comisión por Retiro Total (PBRKRT44).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Rutinas Genéricas y Simuladores/RTE Graba Nombre Especie en Fsx015 (PBRKIRY6).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Rutinas Genéricas y Simuladores/Rutina de cálculo de valor nominal o valor residual (RBRKI300).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Rutinas Genéricas y Simuladores/Rutina General Obtiene Precio de Papel (RRG0009).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Rutinas Genéricas y Simuladores/Rutina que retorna el cupón actual a una fecha (RBRKIE01).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Rutinas Genéricas y Simuladores/Rutina retorna cupón actual a una fecha (RBRKIE01).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Rutinas Genéricas y Simuladores/Simulador de Comisiones (HBRKI952).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Rutinas Genéricas y Simuladores/Simulador del Cálculo de Impuestos (HBRKI220).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Rutinas Genéricas y Simuladores/Simulador del Valor Residual de una Especie (HBRKI300).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Rutinas Genéricas y Simuladores/Simulador del Valor Técnico (HBRKI301).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Servicios Financieros/Exclusión en Pago de Renta (HBRKI605).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Servicios Financieros/Liquidación de Servicios Financieros (HBRKI205).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Servicios Financieros/Listado de Servicios Financieros Contabilizados (HBRKI215).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Mercado de Títulos Valores/Servicios Financieros/Servicios Financieros Operaciones Vigentes (HBRKI207).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Riesgos/Límite Interbancario en la Boleta Electrónica (HBRKC414).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
+  },
+  {
+   "file": "CAP_BT/ORG.INTEGRAL/WEB/ORG.MERCADO DE CAPITALES/Riesgos/Mantenimiento de Calificaciones (HBRKI075).pdf",
+   "ingest": true,
+   "reason": "Especificación de programa Bantotal V2.x (CAP_BT, ORG.MERCADO DE CAPITALES), lote V2.3 del 2026-12-11: el código del nombre es una clase del banco. Va a bt_docs_v2, no a bt_docs (V3R1)."
   }
  ]
 }
