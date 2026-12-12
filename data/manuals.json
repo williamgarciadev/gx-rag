@@ -4591,6 +4591,146 @@
    "file": "bantotal-curado/capacitaciones/campus/sistema_transaccional/_curso.md",
    "ingest": true,
    "reason": "Índice del curso del campus Bantotal: descripción y estado de cada actividad."
+  },
+  {
+   "file": "Bantotal/ETP-10115-GL-V3R1.1 -Cambio de Tasa Operaciones (HPP9014).pdf",
+   "ingest": true,
+   "reason": "Especificación de HPP9014 (cambio de tasa de operaciones). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "Bantotal/ETP-10201-CO-V3R1.1 - Control de tasa de usura (PCO00006).pdf",
+   "ingest": true,
+   "reason": "Especificación de PCO00006 (control de tasa de usura), localización CO. Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "Bantotal/MDI-10103-GL-V3R1.3 - Workflow.pdf",
+   "ingest": true,
+   "reason": "Manual de Workflow. Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "Bantotal/MDU-10115-GL-V3R1.2 - Sistema de Precios.pdf",
+   "ingest": true,
+   "reason": "Manual global de Precios; convive con MDU-10115-CO-V3R1.1, la versión de Colombia. Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "Bantotal/MDU-10207-GL-V3R1.5 - Flujo de Créditos.pdf",
+   "ingest": true,
+   "reason": "Manual de Flujo de Créditos: estaba en la carpeta y no había entrado al RAG por ninguna vía (revisión del 2026-12-11)."
+  },
+  {
+   "file": "CAP_BT/Capacitación 1/2.CURSO TÉCNICO - FUNCIONAL/Ejercicios Tecnico-Funcionales/Cadena de Cierre/Apuntes de Clase - Cadena de cierre.pdf",
+   "ingest": true,
+   "reason": "Apuntes del curso técnico-funcional de Cadena de Cierre. Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/Buenas Prácticas en el Desarrollo de Pantallas.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/Buenas prácticas - Documentar modificaciones de programa.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/Buenas prácticas - Medir el impacto del cambio.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/Buenas prácticas - Nomenclatura atributos y tablas.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/Buenas prácticas - Plataformas.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/Buenas prácticas - Programas Particulares FST900.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/Buenas prácticas - Tipo de dato variables.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/Buenas prácticas - Uso del debug.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/BuenasPracticas - Modelos y atributos V2.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/Exotic - Agregando Condiciones.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/Exotic - Campos auxiliares en tablas.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/Exotic - Quiero Globos Rojos.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/Exotic - Vos Navegas.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/Exotic Programming - Miedo a comentar código.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/Guias de proceso - Implementador - Programador.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/HUB - SCAN SGR.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/Opciones de proceso - Implementador - Programador.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/Taller 1 Invocación a rutinas dentro de una recorrida.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/Taller 2 Resolver sentencias en el caché es más rápido.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/Taller 3 Listado de navegacion y uso de índices.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/Taller 4 Accesos innecesarios a base de datos.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
+  },
+  {
+   "file": "bantotal-curado/videos-buenas-practicas/Taller 5 Actualización de la Base de Datos.md",
+   "ingest": true,
+   "reason": "Transcripción de video de capacitación Bantotal (copia de gx-rag/data/videos_processed). Cargado antes del manifiesto (source sin ruta) y sin control de verify_ingest; se declara y re-ingesta con el formato actual el 2026-12-11, y se borran sus chunks viejos tras respaldarlos en data/backups."
   }
  ]
 }
